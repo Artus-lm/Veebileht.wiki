@@ -7,19 +7,19 @@ See on (pool)ametlik veebileht, koondamaks kogu info Eesti esiliigas mängiva v�
 
 Võrkpalliklubi Structura/Tartu vald veebileht koosneb neljast alalehest.
 
-**Avaleht** </br>
+**Avaleht** <br>
 Avalehel on toodud tabelina välja sel hooajal juba ära olnud ja tulevad mängud. Tabeli veerud on kuupäev ja kellaaeg, asukoht, kodutiim, mängu skoor, võõrsil tiim. Sel lehel on ka pildid tiimist ning klubi kontakt lehe lõpus.
 
-**Tutvustus** </br>
+**Tutvustus** <br>
 Sel lehel oleme välja toonud nii klubi kui ka kõikide mängijate, sh treeneri tutvustused. Tutvustused on võetud VK Structura/Tartu vald Instagrami lehelt.
 
-**Registreerimisvorm** </br>
+**Registreerimisvorm** <br>
 Leht sisaldab registreerimisvormi klubiga liitumiseks. Registreerimisvormis tuleb kirjutada oma nimi, sünnikuupäev, kontakt, soovitud positsioon ja kirjeldus, miks soovid klubiga liituda.
 
-**Disain** </br>
+**Disain** <br>
 Disainis on kasutatud võrkpalliklubi särgil leiduvaid värve: sinist ja valget. Nende värvide koodid on ...
 
-**Test - milline positsioon sobib sulle?** </br>
+**Test - milline positsioon sobib sulle?** <br>
 See on meelelahutusliku eesmärgiga test, mis aitab inimestel naljakate küsimuste kaudu aru saada, milline võrkpallipositsioon neile sobiks.
 
 
