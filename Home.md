@@ -1,0 +1,27 @@
+# Võrkpalliklubi Structura/Tartu vald veebileht
+
+See on (pool)ametlik veebileht, koondamaks kogu info Eesti esiliigas mängiva võrkpalliklubi Structura/Tartu vald kohta. See veebileht on loodud 2025. aasta sügisel aine "Sissejuhatus erialasse" raames. Selle tegid valmis Tartu Ülikooli informaatikatudengid Annabel Jürjenson, Artus Klemm ja Kirke Karolin Tark. Veebilehe eesmärk on teha kogu info klubi kohta fännidele ühest kohast leitavaks. 
+
+
+## Ülesehitus ja teostus
+
+Võrkpalliklubi Structura/Tartu vald veebileht koosneb neljast alalehest.
+
+**Avaleht** </br>
+Avalehel on toodud tabelina välja sel hooajal juba ära olnud ja tulevad mängud. Tabeli veerud on kuupäev ja kellaaeg, asukoht, kodutiim, mängu skoor, võõrsil tiim. Sel lehel on ka pildid tiimist ning klubi kontakt lehe lõpus.
+
+**Tutvustus** </br>
+Sel lehel oleme välja toonud nii klubi kui ka kõikide mängijate, sh treeneri tutvustused. Tutvustused on võetud VK Structura/Tartu vald Instagrami lehelt.
+
+**Registreerimisvorm** </br>
+Leht sisaldab registreerimisvormi klubiga liitumiseks. Registreerimisvormis tuleb kirjutada oma nimi, sünnikuupäev, kontakt, soovitud positsioon ja kirjeldus, miks soovid klubiga liituda.
+
+**Disain** </br>
+Disainis on kasutatud võrkpalliklubi särgil leiduvaid värve: sinist ja valget. Nende värvide koodid on ...
+
+**Test - milline positsioon sobib sulle?** </br>
+See on meelelahutusliku eesmärgiga test, mis aitab inimestel naljakate küsimuste kaudu aru saada, milline võrkpallipositsioon neile sobiks.
+
+
+## Kasutatud tehnoloogiad
+Veebilehe tegemisel on kasutatud mitmeid erinevaid tehnoloogiaid. Kõikide lehtede sisu on kirjutatud märgistuskeeles HTML, disain aga stiilikeeles CSS. Veebilehe komponendid on pandud tööle keeles JavaScript. Mängude tulemuste saamiseks oleme kasutanud web scrape'imist Pythonis. Tulemused ja testi küsimused on pandud kirja formaadis JSON.
