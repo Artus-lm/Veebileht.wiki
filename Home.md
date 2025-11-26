@@ -7,7 +7,7 @@ See on (pool)ametlik veebileht koondamaks kogu info Eesti esiliigas mängiva võ
 Projektimeeskonda kuuluvad Annabel Jürjenson, Artus Klemm ja Kirke Karolin Tark. Järgnevalt on välja toodud nende tööülesanded. <br>
 <br>
 | Ülesanne | Annabel | Artus | Kirke |
-| --- | --- | --- | --- |
+| --- | :-----: | :-----: | :-----: |
 | Rühmasisene infovahetus | x | | x |
 | Koosolekud (aja leidmine ja broneerimine) | | | x |
 | Tähtaegadest kinni pidamine | | | x |
