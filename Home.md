@@ -30,6 +30,8 @@ Projektimeeskonda kuuluvad Annabel Jürjenson, Artus Klemm ja Kirke Karolin Tark
 
 ## Ülesehitus ja teostus
 
+### Ülesehitus
+
 Võrkpalliklubi Structura/Tartu vald veebileht koosneb neljast alalehest.
 
 **Avaleht** <br>
@@ -41,11 +43,13 @@ Sel lehel oleme välja toonud nii klubi kui ka kõikide mängijate, sh treeneri 
 **Registreerimisvorm** <br>
 Leht sisaldab registreerimisvormi klubiga liitumiseks. Registreerimisvormis tuleb kirjutada oma nimi, sünnikuupäev, kontakt, soovitud positsioon ja kirjeldus, miks soovid klubiga liituda.
 
-**Disain** <br>
-Disainis on kasutatud võrkpalliklubi särgil leiduvaid värve: sinist ja valget. Nende värvide koodid on ...
-
 **Test - milline positsioon sobib sulle?** <br>
 See on meelelahutusliku eesmärgiga test, mis aitab inimestel naljakate küsimuste kaudu aru saada, milline võrkpallipositsioon neile sobiks.
+
+### Teostus
+
+**Disain** <br>
+Disainis on kasutatud võrkpalliklubi särgil leiduvaid värve: sinist ja valget. Nende värvide koodid on ...
 
 
 ## Kasutatud tehnoloogiad
