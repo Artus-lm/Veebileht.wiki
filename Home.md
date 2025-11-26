@@ -12,7 +12,7 @@ Projektimeeskonda kuuluvad Annabel Jürjenson, Artus Klemm ja Kirke Karolin Tark
 | Koosolekud (aja leidmine ja broneerimine) | | | x |
 | Tähtaegadest kinni pidamine | | | x |
 | Tööde esitamine Moodle'is | x | | |
-| Liikmete jooksvate probleemide lahendamine | | x | |
+| Töö käigus tekkinud probleemide lahendamine | | x | |
 | Projekti wiki kirjutamine | | | x |
 | README faili teksti kirjutamine | | | x |
 | Avalehe teksti kirjutamine | | | x |
