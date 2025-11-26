@@ -1,7 +1,32 @@
 # Võrkpalliklubi Structura/Tartu vald veebileht
 
-See on (pool)ametlik veebileht, koondamaks kogu info Eesti esiliigas mängiva võrkpalliklubi Structura/Tartu vald kohta. See veebileht on loodud 2025. aasta sügisel aine "Sissejuhatus erialasse" raames. Selle tegid valmis Tartu Ülikooli informaatikatudengid Annabel Jürjenson, Artus Klemm ja Kirke Karolin Tark. Veebilehe eesmärk on teha kogu info klubi kohta fännidele ühest kohast leitavaks. 
+See on (pool)ametlik veebileht koondamaks kogu info Eesti esiliigas mängiva võrkpalliklubi Structura/Tartu vald kohta. See veebileht on loodud 2025. aasta sügisel aine "Sissejuhatus erialasse" raames. Selle tegid valmis Tartu Ülikooli informaatikatudengid Annabel Jürjenson, Artus Klemm ja Kirke Karolin Tark. Veebilehe eesmärk on teha kogu info klubi kohta fännidele ühest kohast leitavaks.
 
+## Tiim ja tööjaotus 
+
+Projektimeeskonda kuuluvad Annabel Jürjenson, Artus Klemm ja Kirke Karolin Tark. Järgnevalt on välja toodud nende tööülesanded. <br>
+<br>
+| Ülesanne | Annabel | Artus | Kirke |
+| --- | --- | --- | --- |
+| Rühmasisene infovahetus | x | | x |
+| Koosolekud (aja leidmine ja broneerimine) | | | x |
+| Tähtaegadest kinni pidamine | | | x |
+| Tööde esitamine Moodle'is | x | | |
+| Projekti wiki kirjutamine | | | x |
+| README faili teksti kirjutamine | | | x |
+| Avalehe teksti kirjutamine | | | x |
+| Tulevaste mängude info funktsionaalsus | | x | | 
+| Testi sisu ja tehniline pool | | | x |
+| Testi CSS fail | | | x |
+| Testi funktsionaalsus | | x | |
+| Kogu JS | | x | |
+| Tutvustuste kogumine ja keeletoimetamine | | | x |
+| Mängijate jm piltide kogumine | | x | | 
+| Veebilehe disain Figmas | x | | |
+| Base.css (värvid, fondid) | x | | | 
+| Components.css (nupud, rippmenüüd) | x | | | 
+| eri.specs.css (erinevused tavastiilist) | x | | |
+| Esitluse kuupäeva valimine | x | x | x |
 
 ## Ülesehitus ja teostus
 
