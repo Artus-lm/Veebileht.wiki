@@ -8,7 +8,7 @@ Projektimeeskonda kuuluvad Annabel Jürjenson, Artus Klemm ja Kirke Karolin Tark
 <br>
 | Ülesanne | Annabel | Artus | Kirke |
 | --- | :-----: | :-----: | :-----: |
-| Rühmasisene infovahetus | x | | x |
+| Rühmasisene infovahetus | x | x | x |
 | Koosolekud (aja leidmine ja broneerimine) | | | x |
 | Tähtaegadest kinni pidamine | | | x |
 | Tööde esitamine Moodle'is | x | | |
