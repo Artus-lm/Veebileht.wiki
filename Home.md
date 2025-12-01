@@ -12,21 +12,22 @@ Projektimeeskonda kuuluvad Annabel Jürjenson, Artus Klemm ja Kirke Karolin Tark
 | Koosolekud (aja leidmine ja broneerimine) | | | x |
 | Tähtaegadest kinni pidamine | | | x |
 | Tööde esitamine Moodle'is | x | | |
-| Töö käigus tekkinud probleemide lahendamine | | x | |
+| Töö käigus tekkinud probleemide lahendamine | x | x | |
 | Projekti wiki kirjutamine | | | x |
 | README faili teksti kirjutamine | | | x |
 | Avalehe teksti kirjutamine | | | x |
 | Tulevaste mängude info funktsionaalsus | | x | | 
 | Testi sisu ja tehniline pool | | | x |
-| Testi CSS ja HTML| | x | |
+| Testi CSS ja HTML| x | x | |
 | Testi funktsionaalsus | | x | |
 | Kogu ülejäänud JS | | x | |
 | Tutvustuste kogumine ja keeletoimetamine | | | x |
 | Mängijate jm piltide kogumine | | x | | 
 | Veebilehe disain Figmas | x | | |
-| Base.css (värvid, fondid) | x | | | 
-| Components.css (nupud, rippmenüüd) | x | | | 
-| eri.specs.css (erinevused tavastiilist) | x | | |
+| Avaleht CSS ja HTML | x | | | 
+| Tutvustused CSS ja HTML | x | | | 
+| Main CSS| x | | |
+| Kodulehe kodukausta üleslaadimine | x | | |
 | Esitluse kuupäeva valimine | x | x | x |
 
 Tööülesannete kogus ühe inimese peale ei ole võrdne, kuid kõik tegid siiski sama palju tööd. Erinevatel ülesannetel oli lihtsalt erinev ajakulu.
