@@ -15,14 +15,14 @@ Projektimeeskonda kuuluvad Annabel Jürjenson, Artus Klemm ja Kirke Karolin Tark
 | Töö käigus tekkinud probleemide lahendamine | x | x | |
 | Projekti wiki kirjutamine | | | x |
 | README faili teksti kirjutamine | | | x |
-| Avalehe teksti kirjutamine | | | x |
+| Avalehe teksti kirjutamine | x | | x |
 | Tulevaste mängude info funktsionaalsus | | x | | 
 | Testi sisu ja tehniline pool | | | x |
 | Testi CSS ja HTML| x | x | |
 | Testi funktsionaalsus | | x | |
 | Kogu ülejäänud JS | | x | |
 | Tutvustuste kogumine ja keeletoimetamine | | | x |
-| Mängijate jm piltide kogumine | | x | | 
+| Mängijate jm piltide kogumine | x | x | | 
 | Veebilehe disain Figmas | x | | |
 | Avaleht CSS ja HTML | x | | | 
 | Tutvustused CSS ja HTML | x | | | 
