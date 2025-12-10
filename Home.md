@@ -53,7 +53,7 @@ See on meelelahutusliku eesmärgiga test, mis aitab inimestel naljakate küsimus
 ### Teostus
 
 **Disain** <br>
-Disainis on kasutatud võrkpalliklubi särgil leiduvaid värve: sinist ja valget. Nende värvide koodid on ...
+Disainis on kasutatud võrkpalliklubi särgil leiduvaid värve: sinist ja valget.
 
 
 ## Kasutatud tehnoloogiad
